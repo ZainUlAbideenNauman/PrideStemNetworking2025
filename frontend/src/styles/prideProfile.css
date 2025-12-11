@@ -1,0 +1,68 @@
+body {
+  background: rgba(255, 172, 172, 0.859); /* start with first color */
+  animation: prideColorChange 20s ease-in-out infinite;
+}
+
+@keyframes prideColorChange {
+  0%, 100% {
+    background: rgba(255, 172, 172, 0.859);   /* lighter red  */
+  }
+  16% {
+    background: rgba(253, 186, 113, 0.858);   /* lighter orange */
+  }
+  32% {
+    background: rgba(255, 249, 133, 0.783);   /* lighter yellow */
+  }
+  48% {
+    background: rgba(129, 255, 164, 0.487);   /* lighter green */
+  }
+  64% {
+    background: rgba(132, 179, 255, 0.549);   /* lighter blue */
+  }
+  80% {
+    background: rgba(225, 133, 255, 0.405);   /* lighter purple */
+  }
+}
+/* Card styling for profile page */
+.profile-card {
+    background: white;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+/* Rainbow underline for the username */
+.profile-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    background: linear-gradient(to right, red, orange, yellow, green, blue, violet);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.pride-button {
+    background: linear-gradient(
+        270deg,
+        #e40303, #ff8c00, #ffed00, #008018, #0048e8,
+        #750787, #f4a8b8, #00cfff, #ffffff, #000000,
+        #784421, #e40303, #ff8c00, #ffed00
+    );
+    background-size: 3000% 100%;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+    animation: prideWave 12s linear infinite; /* seamless moving rainbow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pride-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
